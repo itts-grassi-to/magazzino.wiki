@@ -8,7 +8,8 @@ Come ogni software che si rispetti avrà la sua sezione di etichettatura tramite
 
 
 ## DATABASE
-Il database sarà gestito dal DBMS mariaDB installato su una macchina virtuale debian bookworm 
+Il database sarà gestito dal DBMS mariaDB installato su una macchina virtuale debian bookworm.
+[Modello E/R](https://github.com/itts-grassi-to/magazzino/blob/installazione/modello/magazzinoER.png)
 ## SOFTWARE INSTALLAZIONE
 Scritto in python usando la libreria grafica tkinter. L'eseguibile dovrà essere fornito per i sistemi operativi windows e linux
 ## FRONT-END
