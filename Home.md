@@ -3,7 +3,8 @@ Non è solo un magazzino classico (contenitore di prodotti), ma permetterà all'
 Come ogni software che si rispetti avrà la sua sezione di etichettatura tramite codice a barre (code128).
 È composto da tre parti principali:
 > 1. [[here|HOME#DATABASE]]
-> 2. Il software di `[Software d'installazione](Database)`
+> 2. [[here|HOME#Software d'installazione]]
+> 3. [[here|HOME#FRONT-END]]
 
 
 ## DATABASE
