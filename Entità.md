@@ -11,7 +11,7 @@ Contiene i dati del prodotto. Per ogni istanza sono presenti le seguenti proprie
 1. **idProdotto**: identifica in modo univoco un determinato prodotto
 2. **cb**: codice a barre del prodotto formato da 15 caratteri in sistema esadecimale che verranno codificati con code128
 3. **siglia**: nome del prodotto inserito
-4. **timestamp**: 
-5. **fkCategoria**:
-6. **fkUtente**: 
+4. **timestamp**: timestamp dell'inserimento del prodotto 
+5. **fkCategoria**: codice della categoria del prodotto
+6. **fkUtente**: codice dell'utente che ha inserito il prodotto
 
