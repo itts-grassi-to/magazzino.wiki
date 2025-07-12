@@ -6,6 +6,11 @@ Contiene le specifiche del prodotto inserito. Per ogni istanza sono presenti le 
 4. **visibileA**:  garantisce il livello di visibilità di una specifica; per esempio solo il livello massimo (ruolo AMMINISTRATORE) può visualizzare la specifica relativa all'account administrator.
 5. **fkProdotto**: chiave esterna  prodotto a cui è riferita la specifica
 
+## CATEGORIE
+Contiene le categorie (per esempio _ferramenta, computer, pannelli solari_, etc) di appartenenza dei prodotti. Per ogni istanza sono presenti le seguenti proprietà:
+1. **idCategoria**: identifica in modo univoco la categoria
+2. **descrizione**:  etichetta della categoria (per esempio _ferramenta, computer, pannelli solari_, etc)
+
 ## PRODOTTO
 Contiene i dati del prodotto. Per ogni istanza sono presenti le seguenti proprietà:
 1. **idProdotto**: identifica in modo univoco un determinato prodotto
