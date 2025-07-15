@@ -20,3 +20,8 @@ Contiene i dati del prodotto. Per ogni istanza sono presenti le seguenti proprie
 5. **fkCategoria**: codice della categoria del prodotto
 6. **fkUtente**: codice dell'utente che ha inserito il prodotto
 
+## ASSET_OLDER
+Contiene i dati dei luoghi o delle persone a cui viene assegnato un prodotto. Per ogni istanza sono presenti le seguenti proprietà:
+1. **idAsset**: identifica in modo univoco l'asset
+2. **sigla**: identifica in modo univoco dove o a chi il prodotto sarà assegnato. Per esempio se un computer dovrà essere assegnato all'aula I23 la sigla sarà **I23*. Se il computer verrà assegnato ad uno studente la sigla puotrà essere la sua matricola o la sua email istituzionale
+3. **descrizione**: tutte le informazioni che possono servire in una ricerca dell'asset older (per esempio nome e cognome dell'alunno  
