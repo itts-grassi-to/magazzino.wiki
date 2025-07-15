@@ -25,3 +25,11 @@ Contiene i dati dei luoghi o delle persone a cui viene assegnato un prodotto. Pe
 1. **idAsset**: identifica in modo univoco l'asset
 2. **sigla**: identifica in modo univoco dove o a chi il prodotto sarà assegnato. Per esempio se un computer dovrà essere assegnato all'aula I23 la sigla sarà **I23*. Se il computer verrà assegnato ad uno studente la sigla puotrà essere la sua matricola o la sua email istituzionale
 3. **descrizione**: tutte le informazioni che possono servire in una ricerca dell'asset older (per esempio nome e cognome dell'alunno  
+
+## ASSEGNARE
+L'associazione assegnare diventerà una tabella che oltre al timestamp conterrà le chiavi esterne del prodotto, dell'asset older, dell'utente assegnatore. Conterrà i seguenti campi:
+1. **fkProdotto**: chiave esterna del prodotto
+2. **fkAsset**: chiave esterna dell'asset
+3. **fkUtente**: chiave esterna dell'utente assegnatore
+4. **dataAssegnazione**: timestamp dell'assegnazione
+5. **idAssegnare**: un campo che farà da chiave primaria e permetterà di conservare lo storico dei movimenti: l'ultimo inserimento sarà quello attuale
