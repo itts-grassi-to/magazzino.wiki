@@ -17,8 +17,10 @@ Contiene i dati del prodotto. Per ogni istanza sono presenti le seguenti proprie
 2. **cb**: codice a barre del prodotto formato da 15 caratteri in sistema esadecimale che verranno codificati con code128
 3. **siglia**: nome del prodotto inserito
 4. **timestamp**: timestamp dell'inserimento del prodotto 
-5. **fkCategoria**: codice della categoria del prodotto
-6. **fkUtente**: codice dell'utente che ha inserito il prodotto
+5. **quantita**: quantità del prodotto
+6. **um**: unita di misura del prodotto
+7. **fkCategoria**: codice della categoria del prodotto
+8. **fkUtente**: codice dell'utente che ha inserito il prodotto
 
 ## ASSET_OLDER
 Contiene i dati dei luoghi o delle persone a cui viene assegnato un prodotto. Per ogni istanza sono presenti le seguenti proprietà:
